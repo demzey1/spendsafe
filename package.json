@@ -1,0 +1,21 @@
+{
+  "name": "safespend-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "No-mock hackathon MVP for MetaMask Smart Accounts Kit x 1Shot API Hackathon.",
+  "workspaces": [
+    "buyer",
+    "seller"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "dev:buyer": "npm run dev --workspace buyer",
+    "dev:seller": "npm run dev --workspace seller",
+    "build": "npm run build --workspaces",
+    "typecheck": "npm run typecheck --workspaces"
+  },
+  "engines": {
+    "node": ">=20.19.0",
+    "npm": ">=10.0.0"
+  }
+}
